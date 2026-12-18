@@ -39,7 +39,7 @@
 | [AWS 新账号](https://aws.amazon.com/free/) | $100 + 做任务再得 $100 | 6 个月 | 东京/新加坡 | ⚠️ 官网默认注册入口会按地址国家锁死区域（中国地址锁悉尼），要走传统注册入口；选 Free Plan，**别提前升级 Paid**（单向门，升级后超额真扣卡） |
 | [阿里云国际站](https://www.alibabacloud.com/free) | $90 | 3 个月 | 东京/新加坡 | 需绑卡，不支持 PayPal；对大陆用户注册最友好 |
 | [Google Cloud 试用](https://cloud.google.com/free) | $300 | 90 天 | 东京/新加坡 | 大陆账单国家不在名单，卡发行国与账单地区不一致会报错；90 天从建账单账号起算 |
-| [DigitalOcean](https://www.digitalocean.com/) | 新户约 $200（金额以官网为准） | 60 天 | 新加坡 | GitHub 学生包的 DO 额度已于 2026-07-31 终止，旧教程全过时 |
+| [DigitalOcean](https://www.digitalocean.com/) | 标准新户 $5 | 90 天 | 新加坡 | $200/60 天已降级：官网迁移活动页仍写 $200（到 2026-12-31、需信用卡、面向迁移客户），普通新户实际多为 $5，社区有"预期 $200 只收到 $5"投诉；GitHub 学生包额度已于 2026-07-31 终止 |
 | [Akamai / Linode](https://www.linode.com/lp/free-credit-100-5000/) | $100 | 60 天 | 东京/大阪/新加坡 | 需绑卡不扣费；IP 不能换，只能销毁重建 |
 | [Vultr](https://www.vultr.com/) | 促销赠金约 $100–300 | 30 天 | 东京/大阪/首尔/新加坡 | 有效期短；另有 Free Tier 免费一年（512MB，仅西雅图/法兰克福/迈阿密，抽选制） |
 | [Azure 免费账户](https://azure.microsoft.com/free/) | $200 | 30 天 | 日本东部等 | 另有 12 个月免费 VM（B2ats v2 等 750 小时/月），但公网 IPv4 约 $3.65/月真收费；出站仅前 100GB/月免费 |
