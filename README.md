@@ -8,7 +8,11 @@
 ![verified](https://img.shields.io/badge/核验日期-2026--12--19-blue.svg?style=flat)
 ![license](https://img.shields.io/badge/license-MIT-lightgrey.svg?style=flat)
 
-**简体中文**
+**简体中文** | [繁體中文](README.zh-TW.md) | [English](README.en.md)
+
+<br>
+
+![cover](cover.jpg)
 
 </div>
 
